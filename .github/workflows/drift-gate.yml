@@ -21,7 +21,7 @@ jobs:
           node-version: "22"
 
       - name: Run Agent Centipede PR Drift Gate
-        uses: SEF-Ventures/agent-centipede-oss@v0.8.4
+        uses: SEF-Ventures/agent-centipede-oss@6bdd0f7614ca88df1205d91dbbd3355a4dd4ec4a # v1.0.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
